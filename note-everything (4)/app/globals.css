@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #0F1419;
+  --foreground: #FFFFFF;
+  --primary: #E63946;
+  --primary-dark: #B81C27;
+  --accent: #FF6B35;
+  --accent-dark: #E55A1E;
+  --border: #1E2A3A;
+  --muted: #2A3A4A;
+  --card: #151E2B;
+  --card-foreground: #FFFFFF;
+  --success: #2ECC71;
+  --error: #E74C3C;
+}
+
+.dark {
+  --background: #0F1419;
+  --foreground: #FFFFFF;
+  --primary: #E63946;
+  --primary-dark: #B81C27;
+  --accent: #FF6B35;
+  --accent-dark: #E55A1E;
+  --border: #1E2A3A;
+  --muted: #2A3A4A;
+  --card: #151E2B;
+  --card-foreground: #FFFFFF;
+  --success: #2ECC71;
+  --error: #E74C3C;
+}
+
+@layer base {
+  * {
+    @apply border-[var(--border)];
+  }
+  body {
+    @apply bg-[var(--background)] text-[var(--foreground)];
+  }
+}
